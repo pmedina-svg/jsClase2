@@ -6,7 +6,7 @@ alert("Hola " + nombre);
 
 //VARIABLES
 const ladron = 3;
-let intentos = 3;
+let intentos = 0;
 let encontrado = false;
 
 //INICIO DEL JUEGO
@@ -27,6 +27,17 @@ while(continuar) {
 }
 
 //BUCLE
+
+while(intentos < 3 && !encontrado){
+    const sospechoso = parseInt(prompt("Escribe el número de quién crees que es el ladrón: \n1. Carlos \n2. Diego \n3. Martín \n4. Sebastián"));
+    if(sospechoso == ladron){
+        alert("Felicidades " + nombre + " encontraste al ladrón");
+    }
+    else{
+        intentos++;
+        alert("No es el ladrón, Te queda: ${3 - intentos}");
+    }
+}
 
 
 //CONDICIONAL
