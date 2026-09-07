@@ -1,14 +1,8 @@
 
 //CAPTURA DATOS: le pedimos datos a quien interactua
-function pedirDatos(){
-    const nombre = prompt("Bienvenido al ejercicio de la clase 3 de JS. ¿Cuál es tu nombre?");
-    console.log("el nombre del participante es:", nombre);
-    alert("Hola " + nombre);
-    return nombre;
-}
-
-pedirDatos();
-
+const nombre = prompt("Bienvenido al ejercicio de la clase 2 de JS. ¿Cuál es tu nombre?");
+console.log("el nombre del participante es:", nombre);
+alert("Hola " + nombre);
 
 //VARIABLES: las variables del juego, confirmación si acepta jugar, defino número de posición del ladrón, intentos, el estado si fue encontrado o no.
 let confirmacion;
